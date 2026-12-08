@@ -1,2 +1,5 @@
-# jise-r1-appendix
-Supplementary Appendices A and B for the JISE R1 manuscript on knowledge-graph retrieval and LLM re-ranking for resume recommendation.
+# Appendix
+
+Supplementary materials for “Integrating Knowledge Graph Retrieval and LLM Re-ranking for Resume Recommendation.”
+
+[Appendix.docx](Appendix.docx) contains Appendix A, Retrieval-Augmented Prompt Engineering, and Appendix B, Examples of Knowledge Graph Retrieval Syntax.
